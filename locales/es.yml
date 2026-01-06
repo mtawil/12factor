@@ -5,3 +5,6 @@ es:
   # A text to make known that the article is a translation not an original.
   # Empty for English, original.
   translation: (Traducción de la versión original en Inglés)
+
+  previous: "&laquo; Anterior"
+  next: "Siguiente &raquo;"

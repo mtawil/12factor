@@ -5,3 +5,6 @@ ja:
   # A text to make known that the article is a translation not an original.
   # Empty for English, original.
   translation: （日本語訳）
+
+  previous: "&laquo; 前へ"
+  next: "次へ &raquo;"

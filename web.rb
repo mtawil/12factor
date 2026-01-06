@@ -180,13 +180,15 @@ helpers do
   def render_prev(factor)
     idx = TOC.index(factor)
     return if idx == 0
-    "<a href=\"./#{TOC[idx-1]}\">&laquo; Previous</a>"
+    label = I18n.t(:previous, :default => "&laquo; Previous")
+    "<a href=\"./#{TOC[idx-1]}\">#{label}</a>"
   end
 
   def render_next(factor)
     idx = TOC.index(factor)
     return if idx == TOC.size-1
-    "<a href=\"./#{TOC[idx+1]}\">Next &raquo;</a>"
+    label = I18n.t(:next, :default => "Next &raquo;")
+    "<a href=\"./#{TOC[idx+1]}\">#{label}</a>"
   end
 
   def render_locales(factor)

@@ -5,3 +5,6 @@ pt_br:
   # A text to make known that the article is a translation not an original.
   # Empty for English, original.
   translation: "(traduzido)"
+
+  previous: "&laquo; Anterior"
+  next: "Próximo &raquo;"

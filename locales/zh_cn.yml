@@ -5,3 +5,6 @@ zh_cn:
   # A text to make known that the article is a translation not an original.
   # Empty for English, original.
   translation: （简体中文）
+
+  previous: "&laquo; 上一页"
+  next: "下一页 &raquo;"
